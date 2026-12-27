@@ -9,7 +9,7 @@
 };
 
 &trackball {
-    automouse-layer = <4>;
+    // 自動マウスレイヤーは使わない（2026-12-27 無効化）
     scroll-layers = <5>;
 
     // arrows {
