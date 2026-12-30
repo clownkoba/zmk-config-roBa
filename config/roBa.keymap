@@ -146,7 +146,7 @@
         mac_mouse {
             display-name = "mac_mouse";
             bindings = <
-&kp F1          &kp F2          &kp F3          &kp F4          &kp F5          &kp F6          &kp LG(L)       &kp LC(LA(Q))   &kp LC(F8)      &kp LC(LA(Q))
+&kp F1          &kp F2          &kp F3          &kp F4          &kp F5          &kp F6          &kp LG(L)       &kp LC(LA(Q))   &kp LC(LA(Q))   &kp LC(LA(Q))
 &kp LEFT        &kp UP          &kp DOWN        &kp RIGHT       &trans          &trans          &kp LC(RIGHT)   &kp LC(LEFT)    &mkp MB1        &mkp MB2        &none           &kp LC(F10)
 &trans          &none           &none           &none           &none           &trans          &kp LG(V)       &kp LG(LS(N4))  &lt 8 A         &trans          &trans          &trans
 &kp ESC         &trans          &trans          &trans          &trans          &trans          &kp LG(C)       &kp LG(V)       &kp LS(FSLH)
